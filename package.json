@@ -1,0 +1,23 @@
+{
+  "name": "human-earn",
+  "version": "1.0.0",
+  "description": "Real human insights marketplace for World App",
+  "scripts": {
+    "setup": "npm install && cd contracts && npm install && cd ../backend && npm install && cd ../frontend && npm install",
+    "dev:contracts": "cd contracts && npm run compile",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "deploy:sepolia": "cd contracts && npm run deploy:sepolia",
+    "deploy:worldchain": "cd contracts && npm run deploy:worldchain"
+  },
+  "keywords": [
+    "worldcoin",
+    "world-id",
+    "minikit",
+    "ethereum",
+    "defi"
+  ],
+  "author": "",
+  "license": "MIT"
+}
+
